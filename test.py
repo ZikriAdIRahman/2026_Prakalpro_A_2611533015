@@ -1,0 +1,3 @@
+nama = "monyet"
+
+print(nama)
