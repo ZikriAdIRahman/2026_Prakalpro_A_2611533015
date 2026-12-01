@@ -1,3 +1,0 @@
-nama = "monyet"
-
-print(nama)
