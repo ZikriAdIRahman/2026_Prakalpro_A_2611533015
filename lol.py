@@ -1,3 +1,0 @@
-nama = "test"
-
-print(nama)
